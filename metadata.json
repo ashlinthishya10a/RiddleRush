@@ -1,0 +1,6 @@
+{
+  "name": "Riddle Rush - Judge Dashboard",
+  "description": "A premium SaaS-style admin dashboard with Dual Screen Event Mode (Judge & Audience Mode) for managing live teams, rolling 3D dice, running timed riddles, and casting to projectors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
